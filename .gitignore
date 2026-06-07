@@ -1,0 +1,16 @@
+# Конфіги
+.env
+
+# Віртуальні середовища
+.venv/
+venv/
+env/
+
+# Кеш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Налаштування редактора
+.idea/
+.vscode/
